@@ -1,105 +1,46 @@
-# Task Management App
-Task-Management Web For Admin &amp; Employee
+# Getting Started with Create React App
 
-A full-stack task management application with role-based access control built with React, TypeScript, Node.js, and PostgreSQL.
+This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
-## Features
+## Available Scripts
 
-- **Authentication**: JWT-based login system
-- **Role-based Access**: Admin and Employee roles
-- **Task Management**: 
-  - Admin: Create, assign, update, delete tasks
-  - Employee: View assigned tasks, update status
-- **Task Status**: Assigned, Started, Hold, Completed
-- **Priority Levels**: Low, Medium, High, Urgent
-- **Responsive Design**: Mobile-friendly UI
-- **Real-time Updates**: Instant status updates
+In the project directory, you can run:
 
-## Tech Stack
+### `npm start`
 
-### Backend
-- Node.js with TypeScript
-- Express.js
-- PostgreSQL with pg
-- JWT Authentication
-- bcryptjs for password hashing
-- CORS enabled
+Runs the app in the development mode.\
+Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
 
-### Frontend
-- React.js with TypeScript
-- Context API for state management
-- Modern CSS with CSS Grid & Flexbox
-- Responsive design
+The page will reload if you make edits.\
+You will also see any lint errors in the console.
 
-## Quick Start
+### `npm test`
 
-### Prerequisites
-- Node.js (v16 or higher)
-- PostgreSQL (v12 or higher)
-- npm or yarn
+Launches the test runner in the interactive watch mode.\
+See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
 
-## Backend Setup Steps
-Navigate to backend directory: cd backend
+### `npm run build`
 
-Install dependencies: npm install
+Builds the app for production to the `build` folder.\
+It correctly bundles React in production mode and optimizes the build for the best performance.
 
-Create database: sudo -u postgres psql -c "CREATE DATABASE task_management;"
+The build is minified and the filenames include the hashes.\
+Your app is ready to be deployed!
 
-Configure environment file (.env) with database details
-PORT=5000
-JWT_SECRET=task-management-secret-key-2024
-DB_HOST=localhost
-DB_PORT=5432
-DB_NAME=task_management
-DB_USER=postgres
-DB_PASSWORD=password
+See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
 
-Start server: npm run dev
+### `npm run eject`
 
-## Frontend Setup Steps
-Navigate to frontend directory: cd frontend
+**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
 
-Install dependencies: npm install
+If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
 
-Start application: npm start
+Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
 
- ## Test Login Credentials
-Admin Account (Full Access)
-Email: admin@taskapp.com
+You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
 
-Password: admin123
+## Learn More
 
-Permissions: Create, edit, delete tasks, assign to employees
+You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
 
-Employee Account (Limited Access)
-Email: employee@taskapp.com
-
-Password: employee123
-
-Permissions: View assigned tasks, update status only
-
-## For Administrators
-Login with admin credentials
-
-Create new tasks using "Create Task" button
-
-Assign tasks to employees from dropdown
-
-View all tasks in dashboard with statistics
-
-Filter tasks by status and priority
-
-Edit or delete existing tasks as needed
-
-## For Employees
-Login with employee credentials
-
-View only tasks assigned to you
-
-Update task status using dropdown menu
-
-Filter personal tasks for better organization
-
-Track progress through different status stages
-
-
+To learn React, check out the [React documentation](https://reactjs.org/).
